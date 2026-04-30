@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+:root {
+  --cream: #FAF9F6;
+  --lavender: #9B89C4;
+  --lavender-light: #E8E4F3;
+  --black: #1a1a1a;
+}
+
+body {
+  overflow-x: hidden;
+  background-color: var(--cream);
+  color: var(--black);
+  font-family: 'Inter', sans-serif;
+}

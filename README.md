@@ -1,0 +1,45 @@
+# PawFinder
+
+A pet adoption platform built with React. Browse available animals, submit adoption requests, and manage the shelter — all in one place.
+
+## Features
+
+- **Visitor** — browse all pets and read about the platform
+- **Subscriber** — register, browse pets, and submit adoption requests
+- **Admin** — add/edit pets, view adoption history, manage users and blacklist, see dashboard statistics
+
+## Tech Stack
+
+- React + Vite
+- React Router v6
+- Context API (auth, adoptions, pets)
+- Tailwind CSS v4
+- Recharts
+- Dog CEO API (pet images)
+- localStorage for persistence
+
+## Getting Started
+
+```bash
+npm install
+npm run dev
+```
+
+## Test Accounts
+
+Register with **admin@pawfinder.com** to get admin access. Any other email creates a subscriber account.
+
+## Pages
+
+| Page | Access |
+|------|--------|
+| About | Public |
+| All Pets | Public |
+| Register / Login | Public |
+| Adopt a Pet | Subscriber |
+| Profile | Subscriber |
+| Dashboard | Admin |
+| Add a Pet | Admin |
+| Adoption History | Admin |
+| Users | Admin |
+| Blacklist | Admin |
