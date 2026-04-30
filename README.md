@@ -31,15 +31,15 @@ Register with **admin@pawfinder.com** to get admin access. Any other email creat
 
 ## Pages
 
-| Page | Access |
-|------|--------|
-| About | Public |
-| All Pets | Public |
-| Register / Login | Public |
-| Adopt a Pet | Subscriber |
-| Profile | Subscriber |
-| Dashboard | Admin |
-| Add a Pet | Admin |
-| Adoption History | Admin |
-| Users | Admin |
-| Blacklist | Admin |
+| Page | Public | Subscriber | Admin |
+|------|--------|------------|-------|
+| About | ✓ | ✓ | ✓ |
+| All Pets | ✓ | ✓ | ✓ |
+| Register / Login | ✓ | | |
+| Adopt a Pet | | ✓ | |
+| Profile | | ✓ | ✓ |
+| Dashboard | | | ✓ |
+| Add a Pet | | | ✓ |
+| Adoption History | | | ✓ |
+| Users | | | ✓ |
+| Blacklist | | | ✓ |
