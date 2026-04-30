@@ -27,7 +27,10 @@ npm run dev
 
 ## Test Accounts
 
-Register with **admin@pawfinder.com** to get admin access. Any other email creates a subscriber account.
+| Email | Password | Role |
+|-------|----------|------|
+| admin@pawfinder.com | 123456 | Admin |
+| any other email | your choice | Subscriber |
 
 ## Pages
 
